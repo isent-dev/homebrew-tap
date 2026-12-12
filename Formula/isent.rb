@@ -1,33 +1,33 @@
 # Homebrew formula for the isent CLI, for the isent-dev/homebrew-tap repository (Formula/isent.rb).
 #
-# The archives are attached to the GitHub release v1.1.0 of isent-dev/isent-cli.
+# The archives are attached to the GitHub release v1.1.1 of isent-dev/isent-cli.
 class Isent < Formula
   desc "Command-line interface for the isent email API"
   homepage "https://isent.dev/docs"
-  version "1.1.0"
+  version "1.1.1"
   license "MIT"
 
-  base = "https://github.com/isent-dev/isent-cli/releases/download/v1.1.0"
+  base = "https://github.com/isent-dev/isent-cli/releases/download/v1.1.1"
 
   on_macos do
     on_arm do
-      url "#{base}/isent-1.1.0-darwin-arm64.tar.gz"
-      sha256 "98a61e14c56af738c9649a3e7be9aac74502e0f07b3450cecba8dd35b35b380e"
+      url "#{base}/isent-1.1.1-darwin-arm64.tar.gz"
+      sha256 "a7cdabb7769cedcd6d036a54cf95a13a659417b60e30ecf209deff747796dfd6"
     end
     on_intel do
-      url "#{base}/isent-1.1.0-darwin-x64.tar.gz"
-      sha256 "9a010185536481dee5296fc86a67639d6a1568eabbe89873d4f750ab92452a38"
+      url "#{base}/isent-1.1.1-darwin-x64.tar.gz"
+      sha256 "a17115c3ffd756bc062469fcac235d12b746514f5d80ec6ab9bf3b12a0619ace"
     end
   end
 
   on_linux do
     on_arm do
-      url "#{base}/isent-1.1.0-linux-arm64.tar.gz"
-      sha256 "1e85b38aa843135a4637723f172dd0233a1a28d43f3bbbf7788c96a5e62e9723"
+      url "#{base}/isent-1.1.1-linux-arm64.tar.gz"
+      sha256 "18f5d72c1a0f6af09ce8b832aba557451e876e9cb0934dd6c06146c9e6a73be0"
     end
     on_intel do
-      url "#{base}/isent-1.1.0-linux-x64.tar.gz"
-      sha256 "7ca7812e1e512bb972e45037e6a536567dd2f4a16470aa84d1ac0cef91798537"
+      url "#{base}/isent-1.1.1-linux-x64.tar.gz"
+      sha256 "8a99dd1ca6907925333071690557621231e60733a3501e495a0e326cc8c1bebc"
     end
   end
 
